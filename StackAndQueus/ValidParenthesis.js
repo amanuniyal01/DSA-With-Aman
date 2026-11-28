@@ -1,8 +1,8 @@
 
 const parMap = {
-    ")": "(",
-    "}": "{",
-    "]": '['
+    "(": ")",
+    "{": "}",
+    "[": "]"
 };
 
 const validParenthesis = (str) => {
@@ -10,14 +10,12 @@ const validParenthesis = (str) => {
     let n = str.length;
     for (let i = 0; i < n; i++) {
         if (parMap[str[i]]) {
-            let popElement = stack.pop()
-
-            if (popElement !== parMap[str[i]]) {
-                return false
-            }
+            stack.push(str[i])
         }
         else {
-            stack.push(str[i])
+            let topElement = stack.pop()
+            if (!topElement || str[i] != parMap[topElement])
+                return false
         }
     }
     return stack.length === 0;
