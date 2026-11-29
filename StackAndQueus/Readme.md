@@ -23,3 +23,12 @@ Dequeue: Removes and returns the front element of the queue.
 Front (or Peek): Returns the front element of the queue without removing it.
 IsEmpty: Checks if the queue is empty.
 Size: Returns the number of elements in the queue.
+
+-------REVISION------
+
+1 => Valid Parenthesis
+
+- Use a map to Store opening and Closing Brackets
+- Check if the bracket has a pair in map if yes just push the bracket into the stack
+- Otherwise pop the element and return false if either the popElement is undefined || the current bracket is not quals to the popElement i.e. map[popElement] popElement = stack.pop()
+- return true if stack is empty.
