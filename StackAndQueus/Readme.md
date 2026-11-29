@@ -32,3 +32,9 @@ Size: Returns the number of elements in the queue.
 - Check if the bracket has a pair in map if yes just push the bracket into the stack
 - Otherwise pop the element and return false if either the popElement is undefined || the current bracket is not quals to the popElement i.e. map[popElement] popElement = stack.pop()
 - return true if stack is empty.
+
+2 => Remove Outermost Parenthesis
+
+- Create a variable(level) Check if the char is "(" increase the level++
+- If level length is > 1 add it into ans ans +=s[i].
+- else if (level>1) add in ans and dec level-- , return ans.
