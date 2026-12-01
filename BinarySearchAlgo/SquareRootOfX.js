@@ -8,7 +8,7 @@ const squareRootOfX = (x) => {
 
     while (left <= right) {
 
-        let middle = Math.floor((left + right) / 2);
+        let middle = left + Math.floor((right - left) / 2); // Best way to Find Middle element It'll avoid overflow.
 
         //If the square of middle is equals to x.
         if (middle * middle === x) {
